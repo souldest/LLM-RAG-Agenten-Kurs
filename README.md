@@ -62,7 +62,7 @@ os.environ["OPENAI_API_KEY"] = "DEIN_API_KEY"
 Ohne API-Key läuft das Notebook im Dummy-Modus mit Beispielantworten.
 
 📚 Voraussetzungen
-Python 3.9 oder neuer
+Python 3.8 oder neuer
 
 Jupyter Notebook / JupyterLab
 
